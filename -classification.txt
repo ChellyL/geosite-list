@@ -155,6 +155,7 @@ geosite:ookla-speedtest
 
 * Category: ai
 geosite:jetbrains-ai
+geosite:meta-ai
 geosite:xiaomi-ai
 
 * Category: express

@@ -23,6 +23,7 @@ geosite:category-browser-!cn
 geosite:category-cas
 geosite:category-cdn-!cn
 geosite:category-cdn-cn
+geosite:category-cn-expat
 geosite:category-collaborate-cn
 geosite:category-communication
 geosite:category-companies

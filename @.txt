@@ -216,6 +216,7 @@ geosite:bilibili@!cn
 geosite:bilibili-cdn@!cn
 geosite:boc@!cn
 geosite:bytedance-ai-!cn@!cn
+geosite:category-cn-expat@!cn
 geosite:category-pt@!cn
 geosite:ccb@!cn
 geosite:chinamobile@!cn
@@ -258,6 +259,7 @@ geosite:youku@!cn
 
 *Category: telemetry
 geosite:anthropic@telemetry
+geosite:bybit@telemetry
 geosite:bytedance@telemetry
 geosite:category-telemetry@telemetry
 geosite:cloudflare@telemetry

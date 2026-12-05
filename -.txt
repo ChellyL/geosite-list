@@ -41,6 +41,7 @@ geosite:category-browser-!cn
 geosite:category-cas
 geosite:category-cdn-!cn
 geosite:category-cdn-cn
+geosite:category-cn-expat
 geosite:category-collaborate-cn
 geosite:category-communication
 geosite:category-companies
@@ -169,6 +170,7 @@ geosite:internet-archive
 geosite:jetbrains-ai
 geosite:lark-global
 geosite:mailru-group
+geosite:meta-ai
 geosite:microsoft-dev
 geosite:microsoft-pki
 geosite:mihoyo-cn

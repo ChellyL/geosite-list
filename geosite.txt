@@ -231,6 +231,7 @@ geosite:category-browser-!cn
 geosite:category-cas
 geosite:category-cdn-!cn
 geosite:category-cdn-cn
+geosite:category-cn-expat
 geosite:category-collaborate-cn
 geosite:category-communication
 geosite:category-companies
@@ -906,6 +907,7 @@ geosite:meituan
 geosite:meizu
 geosite:messenger
 geosite:meta
+geosite:meta-ai
 geosite:metabrainz
 geosite:metacritic
 geosite:metart
@@ -1222,6 +1224,7 @@ geosite:skillshare
 geosite:sky
 geosite:skyeng
 geosite:skyperfect
+geosite:skyworth
 geosite:slack
 geosite:slideshare
 geosite:sling

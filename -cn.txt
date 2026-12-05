@@ -4,6 +4,7 @@ geosite:category-automobile-cn
 geosite:category-bank-cn
 geosite:category-blog-cn
 geosite:category-cdn-cn
+geosite:category-cn-expat
 geosite:category-collaborate-cn
 geosite:category-dev-cn
 geosite:category-documents-cn
