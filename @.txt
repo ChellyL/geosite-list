@@ -31,6 +31,7 @@ geosite:ozon@ads
 geosite:picacg@ads
 geosite:pixiv@ads
 geosite:qihoo360@ads
+geosite:qingtingfm@ads
 geosite:sber@ads
 geosite:sberbank@ads
 geosite:segment@ads

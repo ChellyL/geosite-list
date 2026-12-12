@@ -60,6 +60,7 @@ geosite:picacg@ads
 geosite:pikpak@ads
 geosite:pixiv@ads
 geosite:qihoo360@ads
+geosite:qingtingfm@ads
 geosite:rostelecom@ads
 geosite:samsung@ads
 geosite:sber@ads
