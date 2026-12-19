@@ -632,6 +632,7 @@ geosite:google-scholar
 geosite:google-trust-services
 geosite:googlefcm
 geosite:goproxy
+geosite:goqsystem
 geosite:gracg
 geosite:grafanalabs
 geosite:grapheneos
