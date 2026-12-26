@@ -38,6 +38,7 @@ geosite:category-betting-ru
 geosite:category-blog-cn
 geosite:category-bourse-ir
 geosite:category-browser-!cn
+geosite:category-captcha
 geosite:category-cas
 geosite:category-cdn-!cn
 geosite:category-cdn-cn

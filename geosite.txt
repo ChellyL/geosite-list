@@ -228,6 +228,7 @@ geosite:category-betting-ru
 geosite:category-blog-cn
 geosite:category-bourse-ir
 geosite:category-browser-!cn
+geosite:category-captcha
 geosite:category-cas
 geosite:category-cdn-!cn
 geosite:category-cdn-cn
@@ -948,6 +949,7 @@ geosite:motorola
 geosite:movefree
 geosite:moxing
 geosite:mozilla
+geosite:mrbeast
 geosite:msi
 geosite:msn
 geosite:mts-ru
