@@ -83,6 +83,7 @@ geosite:calgoncarbon@cn
 geosite:canon@cn
 geosite:category-captcha@cn
 geosite:category-companies@cn
+geosite:category-container@cn
 geosite:category-enhance-gaming@cn
 geosite:category-food-cn@cn
 geosite:category-game-platforms-download@cn
@@ -156,6 +157,7 @@ geosite:razer@cn
 geosite:rb@cn
 geosite:reabble@cn
 geosite:riot@cn
+geosite:roborock@cn
 geosite:samsung@cn
 geosite:sectigo@cn
 geosite:shopee@cn
@@ -267,11 +269,13 @@ geosite:category-telemetry@telemetry
 geosite:cloudflare@telemetry
 geosite:github@telemetry
 geosite:github-copilot@telemetry
+geosite:mediascope-ru@telemetry
 geosite:meitu@telemetry
 geosite:microsoft@telemetry
 geosite:osu@telemetry
 geosite:shuqi@telemetry
 geosite:volcengine@telemetry
+geosite:wordpress@telemetry
 
 *Category: -!cn
 geosite:category-bank-cn@-!cn

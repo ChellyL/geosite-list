@@ -801,6 +801,7 @@ geosite:khanacademy
 geosite:kick
 geosite:kindle
 geosite:kindle4rss
+geosite:kingdee
 geosite:kingkonglive
 geosite:kingsoft
 geosite:kinopoisk
@@ -899,6 +900,7 @@ geosite:mcdonalds
 geosite:mdn
 geosite:meadjohnson
 geosite:mediachinesegroup
+geosite:mediascope-ru
 geosite:medium
 geosite:meduza
 geosite:mega
@@ -988,6 +990,7 @@ geosite:nexitally
 geosite:nexo
 geosite:nexon
 geosite:nexusmods
+geosite:nfnews
 geosite:nga
 geosite:nginx
 geosite:ngrok
@@ -1162,6 +1165,7 @@ geosite:reuters
 geosite:rferl
 geosite:riot
 geosite:roblox
+geosite:roborock
 geosite:rockstar
 geosite:roku
 geosite:rossiyasegodnya
@@ -1290,6 +1294,7 @@ geosite:subscene
 geosite:suishouji
 geosite:sumkoo
 geosite:suning
+geosite:suno
 geosite:supercell
 geosite:supersonic
 geosite:surflite
@@ -1413,6 +1418,7 @@ geosite:uoliv
 geosite:upai
 geosite:usersdrive
 geosite:uu-chat
+geosite:v2ex
 geosite:v2ray
 geosite:v8
 geosite:vancl
@@ -1509,12 +1515,14 @@ geosite:xiaoyuzhou
 geosite:ximalaya
 geosite:xingkongwuxianmedia
 geosite:xingrz
+geosite:xinhua
 geosite:xnxx
 geosite:xtom
 geosite:xueersi
 geosite:xueqiu
 geosite:xunlei
 geosite:xvideos
+geosite:yadro
 geosite:yahoo
 geosite:yandex
 geosite:ycombinator

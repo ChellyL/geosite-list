@@ -112,6 +112,7 @@ geosite:category-tech-media-ru
 geosite:category-travel-ru
 geosite:genotek-ru
 geosite:ideco-ru
+geosite:mediascope-ru
 geosite:mts-ru
 geosite:myoffice-ru
 geosite:nic-ru

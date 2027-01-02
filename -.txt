@@ -171,6 +171,7 @@ geosite:internet-archive
 geosite:jetbrains-ai
 geosite:lark-global
 geosite:mailru-group
+geosite:mediascope-ru
 geosite:meta-ai
 geosite:microsoft-dev
 geosite:microsoft-pki

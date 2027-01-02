@@ -27,6 +27,7 @@ geosite:calgoncarbon@cn
 geosite:canon@cn
 geosite:category-captcha@cn
 geosite:category-companies@cn
+geosite:category-container@cn
 geosite:category-enhance-gaming@cn
 geosite:category-game-platforms-download@cn
 geosite:category-ip-geo-detect@cn
@@ -98,6 +99,7 @@ geosite:razer@cn
 geosite:rb@cn
 geosite:reabble@cn
 geosite:riot@cn
+geosite:roborock@cn
 geosite:samsung@cn
 geosite:sectigo@cn
 geosite:shopee@cn
